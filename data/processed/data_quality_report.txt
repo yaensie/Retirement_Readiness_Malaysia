@@ -1,0 +1,39 @@
+DATA QUALITY REPORT - RETIREMENT READINESS MALAYSIA
+============================================================
+
+File: clean_cpi_state_annual.csv
+Shape (rows, cols): (272, 4)
+Years: 2010 to 2026 (count=17)
+States (16): Johor, Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya
+Missing values: inflation_yoy_pct=16
+
+File: clean_formal_wages_state.csv
+Shape (rows, cols): (918, 5)
+Years: 2022 to 2026 (count=5)
+States (17): Johor, Kedah, Kelantan, Malaysia, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya
+Missing values: None
+
+File: clean_hies_state.csv
+Shape (rows, cols): (32, 8)
+Years: 2022 to 2024 (count=2)
+States (16): Johor, Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya
+Missing values: None
+
+File: clean_lifetables_state_both.csv
+Shape (rows, cols): (2016, 13)
+Years: 2020 to 2026 (count=7)
+States (16): Johor, Kedah, Kelantan, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya
+Age groups (18): 0, 1-4, 5-9, 10-14, 15-19, 20-24, 25-29, 30-34, 35-39, 40-44, 45-49, 50-54, 55-59, 60-64, 65-69, 70-74, 75-79, 80+
+Missing values: survival_ratio=112
+
+File: clean_wages_age_both.csv
+Shape (rows, cols): (176, 7)
+Years: 2010 to 2025 (count=16)
+Age groups (11): overall, 15-19, 20-24, 25-29, 30-34, 35-39, 40-44, 45-49, 50-54, 55-59, 60-64
+Missing values: None
+
+File: clean_wages_state_both.csv
+Shape (rows, cols): (272, 7)
+Years: 2010 to 2025 (count=16)
+States (17): Johor, Kedah, Kelantan, Malaysia, Melaka, Negeri Sembilan, Pahang, Perak, Perlis, Pulau Pinang, Sabah, Sarawak, Selangor, Terengganu, W.P. Kuala Lumpur, W.P. Labuan, W.P. Putrajaya
+Missing values: None
